@@ -16,7 +16,7 @@ const intervalId = setInterval(() => {
 
     if (messageCount >=60) {
         clearInterval(intervalId);
-        console.log("После 60 сеунд интервал остановлен");
+        console.log("После 60 раз интервал остановлен");
     }
 }, 1000);
 
