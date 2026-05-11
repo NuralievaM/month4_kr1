@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="timer">
+                <span class="second">10</span>
+                <div class="buttons">
+                    <button id="start">Start</button>
+                    <button id="stop">Stop</button>
+                    <button id="reset">Reset</button>
+                </div>
+            </div>
+
+            <div class="block active">
+            </div>
+
+            <div class="search-json">
+                <div class="input-button">
+                    <input type="text" id="loginInput" placeholder="Введите логин">
+                    <button id="checkBtn">Проверить</button>
+                </div>
+                <div class="result">
+                    <div id="userCard"></div>
+                    <p id="message"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+
+</body>
+
+</html>
